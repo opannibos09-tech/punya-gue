@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shop - M. SOFAN SOFIANSYAH</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "inverse-on-surface": "#f6efec",
+                "surface-variant": "#e8e1de",
+                "on-tertiary-fixed": "#261900",
+                "on-tertiary-container": "#af9158",
+                "inverse-surface": "#33302e",
+                "primary-container": "#2d2d2d",
+                "surface-dim": "#dfd9d6",
+                "on-primary-fixed-variant": "#474747",
+                "on-tertiary": "#ffffff",
+                "on-tertiary-fixed-variant": "#5a4312",
+                "on-error-container": "#93000a",
+                "tertiary-container": "#3d2a00",
+                "primary-fixed": "#e4e2e1",
+                "on-secondary": "#ffffff",
+                "secondary-fixed-dim": "#d6c2be",
+                "outline": "#747878",
+                "surface-container-lowest": "#ffffff",
+                "primary": "#181919",
+                "on-surface-variant": "#444748",
+                "tertiary-fixed": "#ffdea4",
+                "surface-tint": "#5f5e5e",
+                "on-primary-fixed": "#1b1c1c",
+                "tertiary": "#231700",
+                "tertiary-fixed-dim": "#e4c285",
+                "surface-container": "#f3ecea",
+                "on-secondary-container": "#70615e",
+                "on-background": "#1d1b1a",
+                "surface-bright": "#fff8f5",
+                "surface-container-low": "#f9f2ef",
+                "surface": "#fff8f5",
+                "error-container": "#ffdad6",
+                "on-error": "#ffffff",
+                "on-primary-container": "#959494",
+                "inverse-primary": "#c8c6c6",
+                "on-primary": "#ffffff",
+                "surface-container-highest": "#e8e1de",
+                "secondary-fixed": "#f3deda",
+                "secondary": "#6a5b58",
+                "error": "#ba1a1a",
+                "surface-container-high": "#ede7e4",
+                "primary-fixed-dim": "#c8c6c6",
+                "background": "#fff8f5",
+                "secondary-container": "#f3deda",
+                "on-secondary-fixed": "#241917",
+                "outline-variant": "#c4c7c7",
+                "on-surface": "#1d1b1a",
+                "on-secondary-fixed-variant": "#514441"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "margin-tablet": "32px",
+                    "unit": "8px",
+                    "container-max": "1440px",
+                    "section-gap": "160px",
+                    "margin-mobile": "20px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "caption": ["Inter"],
+                    "headline-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "label-caps": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-xl": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "30px", "fontWeight": "400"}],
+                    "caption": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "54px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "headline-xl": ["60px", {"lineHeight": "68px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+        
+        .nav-drawer {
+            transform: translateX(-100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .nav-drawer.open {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md">
+<!-- Navigation Drawer -->
+<div class="fixed inset-0 bg-primary/20 backdrop-blur-sm z-[55] hidden" id="drawerOverlay" onclick="toggleDrawer()"></div>
+<aside class="nav-drawer h-full w-80 fixed left-0 top-0 bg-surface dark:bg-surface-dim shadow-xl dark:shadow-none z-[60] flex flex-col py-12 px-8" id="navDrawer">
+<h2 class="font-headline-md text-headline-md text-primary mb-12">THE COLLECTIONS</h2>
+<nav class="flex flex-col gap-6">
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2 rounded" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps">HOME</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2 rounded" href="#">
+<span class="material-symbols-outlined">gallery_thumbnail</span>
+<span class="font-label-caps text-label-caps">PORTFOLIO</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2 rounded" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-label-caps">ABOUT</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2 rounded" href="#">
+<span class="material-symbols-outlined">content_cut</span>
+<span class="font-label-caps text-label-caps">SERVICES</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2 rounded" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-caps text-label-caps">LOOKBOOK</span>
+</a>
+<a class="flex items-center gap-4 text-primary font-bold tracking-widest border-l-2 border-primary pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2 rounded" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-label-caps text-label-caps">SHOP</span>
+</a>
+</nav>
+</aside>
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<button class="p-2 text-primary dark:text-primary-fixed hover:bg-surface-variant/50 rounded-full transition-colors" onclick="toggleDrawer()">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-primary-fixed">M. SOFAN SOFIANSYAH</h1>
+<button class="flex items-center gap-2 text-primary dark:text-primary-fixed font-label-caps text-label-caps hover:bg-surface-variant/50 p-2 px-4 rounded-full transition-colors">
+<span>CART</span>
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[120px] pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<!-- Page Header & Filters -->
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8 border-b border-outline-variant/30 pb-8">
+<div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-primary mb-4">The Shop</h2>
+<p class="text-on-surface-variant font-body-lg max-w-2xl">Curated objects and editorial prints, designed with minimalist precision and tactile elegance.</p>
+</div>
+<div class="flex gap-4 w-full md:w-auto">
+<div class="relative w-full md:w-48">
+<select class="w-full appearance-none bg-transparent border-0 border-b border-primary text-primary font-label-caps text-label-caps py-2 pl-0 pr-8 focus:ring-0 focus:border-primary cursor-pointer">
+<option>ALL CATEGORIES</option>
+<option>PRINTS</option>
+<option>OBJECTS</option>
+<option>APPAREL</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-primary">arrow_drop_down</span>
+</div>
+<div class="relative w-full md:w-48">
+<select class="w-full appearance-none bg-transparent border-0 border-b border-primary text-primary font-label-caps text-label-caps py-2 pl-0 pr-8 focus:ring-0 focus:border-primary cursor-pointer">
+<option>SORT: FEATURED</option>
+<option>PRICE: LOW TO HIGH</option>
+<option>PRICE: HIGH TO LOW</option>
+<option>NEWEST</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-primary">arrow_drop_down</span>
+</div>
+</div>
+</div>
+<!-- Product Grid (Asymmetric Editorial Style) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Product 1 (Large) -->
+<article class="md:col-span-8 product-card group cursor-pointer mb-12">
+<div class="relative aspect-[4/3] overflow-hidden mb-6 bg-surface-variant">
+<img class="w-full h-full object-cover product-image transition-transform duration-700 ease-out" data-alt="A luxurious, minimalist fashion editorial photograph of a bespoke silk garment draped elegantly over a modern, brutalist concrete pedestal. High-key, soft white studio lighting illuminates the scene, highlighting the delicate textures of the fabric against the raw stone. The aesthetic is sophisticated, calm, and high-end, utilizing a pristine white background with subtle warm cream tones and precise architectural composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg6YoRQ5bSZKeimGqVlMdVPORVOlaNX80w0VcPSmtanNinQEY1RtK5Cy4_tjGBul9o2uKLPa71SVhyTmSCf7Ix1vm7gKCsMo2i9opCBZkM401W6PnY0TZwTpr4lPxs4D4EcSeiQ1eI6dM_VwMsWBss6yn0MSaMUNGA0PXv-ETAkMqzy6OecIjGLhgNTvJ6iUlniw4WayjCO88VLYji-oMvjWaP2xMQX54Sc4FSwQX254ys34SJ8MNztQ"/>
+<button class="absolute bottom-6 right-6 bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-tertiary-container">
+                        ADD TO CART
+                    </button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Silk Drape Studio Print</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant opacity-60">LIMITED EDITION PRINT</p>
+</div>
+<span class="font-body-lg text-primary">$250</span>
+</div>
+</article>
+<!-- Product 2 (Small) -->
+<article class="md:col-span-4 product-card group cursor-pointer mb-12 mt-0 md:mt-32">
+<div class="relative aspect-[4/5] overflow-hidden mb-6 bg-surface-variant">
+<img class="w-full h-full object-cover product-image transition-transform duration-700 ease-out" data-alt="A close-up, highly detailed shot of a curated lifestyle object: a sleek, matte black ceramic vase resting on a polished gold tray. The lighting is dramatic yet soft, creating elegant reflections on the metallic surface. The background is a stark, warm cream color, emphasizing the minimalist and luxurious tactile quality of the materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaM7rigjFzdPEjFKojZ0jPlIpG-_dnpQ1D0fT8g25rseJaiIDAC-QYbsVzNEo_25E8gInEBDAdRexx_7L4Rx9saRRx_uARRnGc2JD1P5F7sitPH497tFPDP5urIfZrgwHm-iOhI2A30TKFenhCHrMxJqM9bsVj372SXMDTXl4MpligbcJ-bMoqEGuK1Nn8sn_iSiRSxWUsxd__pDHwKw_SaFNkEQiioMavS32mxU1VWwBVkcPCin_1Gw"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary font-label-caps text-label-caps px-4 py-2 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-tertiary-container">
+                        ADD TO CART
+                    </button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2 text-xl">Noir Ceramic Vessel</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant opacity-60">OBJECTS</p>
+</div>
+<span class="font-body-lg text-primary">$180</span>
+</div>
+</article>
+<!-- Product 3 (Medium) -->
+<article class="md:col-span-6 product-card group cursor-pointer mb-12">
+<div class="relative aspect-[1/1] overflow-hidden mb-6 bg-surface-variant">
+<img class="w-full h-full object-cover product-image transition-transform duration-700 ease-out" data-alt="A minimalist flat lay arrangement of luxury stationery and a gold fountain pen on a soft blush textured background. The composition relies on precise alignment and deliberate asymmetry, reflecting high-end editorial aesthetics. Soft, diffused lighting creates gentle shadows, emphasizing the calm, curated personality of the design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQCUe6ryVpOM3xj8VXtDI4_wUNjfytWJfY2uINkmmrqcpYI9X6lmbVbMlWb3pYoVSr_YmUCa2UNfPvjJzKosp9qIeyNRfWomSPCXmdACum2jyiAwC9wosJycvYp9yhng3JAXAtG33He1dDDEKYWBHIbQtBd3iTHTFHybybx-0ebIKaEVRunK14lIU5NudmWgRNXRm-HHPWmeCn1vKIwoHd12nrD65bqi6TsPSUN9lb0I2zkQ27WudxNQ"/>
+<button class="absolute bottom-6 right-6 bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-tertiary-container">
+                        ADD TO CART
+                    </button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Curated Stationery Set</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant opacity-60">DESK ESSENTIALS</p>
+</div>
+<span class="font-body-lg text-primary">$95</span>
+</div>
+</article>
+<!-- Product 4 (Medium Offset) -->
+<article class="md:col-span-5 md:col-start-8 product-card group cursor-pointer mb-12 mt-0 md:-mt-16">
+<div class="relative aspect-[4/5] overflow-hidden mb-6 bg-surface-variant">
+<img class="w-full h-full object-cover product-image transition-transform duration-700 ease-out" data-alt="An ethereal fashion portrait shot in a minimalist studio environment. The subject is partially obscured by flowing, translucent white chiffon fabric, creating a sense of effortless luxury and soft motion. The color palette features warm cream tones, subtle soft blush accents, and deep charcoal shadows, embodying a sophisticated, editorial magazine style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRm1ymV8KrgFhXm3F8tkYMyRf3rlMRfqH6aH0EjhUj8XeXD948ORPZohjojKPu6x_aKDQ4B9uTIUcRsPDDbOtTngRIcgCVxy-Ig7iV5_p_2EmnPZyYHwLKICMP7XgOeidmSMqYXDbGEDccdPywSjDPgEJj9gBE9QWxR78FLVjuF2FS6NNV-AQZcdxVWsKy36gLjdt1tCUSXkEbvCO-F1XHwmo5fDw3Kml9i4iWOTXvxe72OO_scD8otg"/>
+<button class="absolute bottom-6 right-6 bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:bg-tertiary-container">
+                        ADD TO CART
+                    </button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Ethereal Motion Print</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant opacity-60">GALLERY EDITION</p>
+</div>
+<span class="font-body-lg text-primary">$310</span>
+</div>
+</article>
+</div>
+<div class="mt-16 text-center border-t border-outline-variant/30 pt-16">
+<button class="bg-transparent border border-primary text-primary font-label-caps text-label-caps px-8 py-4 rounded hover:bg-primary hover:text-on-primary transition-colors duration-300">
+                LOAD MORE
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant/20 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="w-full md:w-1/3">
+<h3 class="font-headline-lg text-headline-lg text-primary mb-6">M. SOFAN SOFIANSYAH</h3>
+<p class="text-on-surface-variant font-body-md mb-8 max-w-xs">Elevating digital presence through intentional design and structural discipline.</p>
+<div class="text-secondary dark:text-on-secondary-fixed-variant font-label-caps text-label-caps">
+                    © 2024 M. SOFAN SOFIANSYAH. ALL RIGHTS RESERVED.
+                </div>
+</div>
+<div class="w-full md:w-2/3 flex flex-wrap justify-between md:justify-end gap-12 md:gap-24">
+<nav class="flex flex-col gap-4">
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300 font-label-caps text-label-caps" href="#">COLLECTIONS</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300 font-label-caps text-label-caps" href="#">SERVICES</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300 font-label-caps text-label-caps" href="#">ABOUT</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300 font-label-caps text-label-caps" href="#">JOURNAL</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300 font-label-caps text-label-caps" href="#">CONTACT</a>
+</nav>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary mb-2">NEWSLETTER</span>
+<div class="relative">
+<input class="bg-transparent border-0 border-b border-primary text-primary font-label-caps text-label-caps py-2 pl-0 pr-8 focus:ring-0 focus:border-primary w-full md:w-64 placeholder-on-surface-variant/50" placeholder="YOUR EMAIL" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-primary hover:text-tertiary-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('navDrawer');
+            const overlay = document.getElementById('drawerOverlay');
+            
+            if (drawer.classList.contains('open')) {
+                drawer.classList.remove('open');
+                overlay.classList.add('hidden');
+                document.body.style.overflow = '';
+            } else {
+                drawer.classList.add('open');
+                overlay.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+    </script>
+</body></html>

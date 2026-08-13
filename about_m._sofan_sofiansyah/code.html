@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About - M. Sofan Sofiansyah</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#f6efec",
+                        "surface-variant": "#e8e1de",
+                        "on-tertiary-fixed": "#261900",
+                        "on-tertiary-container": "#af9158",
+                        "inverse-surface": "#33302e",
+                        "primary-container": "#2d2d2d",
+                        "surface-dim": "#dfd9d6",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5a4312",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#3d2a00",
+                        "primary-fixed": "#e4e2e1",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#d6c2be",
+                        "outline": "#747878",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#181919",
+                        "on-surface-variant": "#444748",
+                        "tertiary-fixed": "#ffdea4",
+                        "surface-tint": "#5f5e5e",
+                        "on-primary-fixed": "#1b1c1c",
+                        "tertiary": "#231700",
+                        "tertiary-fixed-dim": "#e4c285",
+                        "surface-container": "#f3ecea",
+                        "on-secondary-container": "#70615e",
+                        "on-background": "#1d1b1a",
+                        "surface-bright": "#fff8f5",
+                        "surface-container-low": "#f9f2ef",
+                        "surface": "#fff8f5",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#959494",
+                        "inverse-primary": "#c8c6c6",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e8e1de",
+                        "secondary-fixed": "#f3deda",
+                        "secondary": "#6a5b58",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#ede7e4",
+                        "primary-fixed-dim": "#c8c6c6",
+                        "background": "#fff8f5",
+                        "secondary-container": "#f3deda",
+                        "on-secondary-fixed": "#241917",
+                        "outline-variant": "#c4c7c7",
+                        "on-surface": "#1d1b1a",
+                        "on-secondary-fixed-variant": "#514441"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "margin-tablet": "32px",
+                        "unit": "8px",
+                        "container-max": "1440px",
+                        "section-gap": "160px",
+                        "margin-mobile": "20px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "caption": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "30px", "fontWeight": "400" }],
+                        "caption": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "display-lg": ["84px", { "lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "display-lg-mobile": ["48px", { "lineHeight": "54px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "headline-xl": ["60px", { "lineHeight": "68px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .img-container {
+            overflow: hidden;
+        }
+        
+        .img-container img {
+            transition: transform 0.6s ease-out;
+        }
+        
+        .img-container:hover img {
+            transform: scale(1.05);
+        }
+        
+        .carousel-track {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-surface-variant selection:text-primary min-h-screen flex flex-col">
+<!-- TopAppBar Component -->
+<header class="bg-surface/80 dark:bg-surface/80 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<button aria-label="Menu" class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300" id="menu-btn">
+<span class="material-symbols-outlined" data-icon="menu" data-weight="regular">menu</span>
+</button>
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-primary-fixed hover:scale-[1.02] transition-transform duration-500 ease-out cursor-pointer">
+                M. SOFAN SOFIANSYAH
+            </div>
+<button aria-label="CART" class="text-on-surface-variant dark:text-on-primary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 font-label-caps text-label-caps">
+                CART
+            </button>
+</div>
+</header>
+<!-- NavigationDrawer Component -->
+<div class="bg-surface dark:bg-surface-dim h-full w-80 fixed left-0 top-0 shadow-xl dark:shadow-none z-[60] -translate-x-full transition-transform duration-300 ease-in-out" id="nav-drawer">
+<div class="flex flex-col h-full py-12 px-8">
+<div class="flex justify-between items-center mb-12">
+<h2 class="font-headline-md text-headline-md text-primary">THE COLLECTIONS</h2>
+<button class="text-on-surface-variant hover:text-primary" id="close-drawer">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<nav class="flex flex-col gap-6 font-label-caps text-label-caps">
+<a class="text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span> HOME
+                </a>
+<a class="text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="gallery_thumbnail">gallery_thumbnail</span> PORTFOLIO
+                </a>
+<a class="text-primary font-bold tracking-widest border-l-2 border-primary pl-4 hover:bg-surface-variant/20 transition-colors duration-200 flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span> ABOUT
+                </a>
+<a class="text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="content_cut">content_cut</span> SERVICES
+                </a>
+<a class="text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span> LOOKBOOK
+                </a>
+<a class="text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 flex items-center gap-3" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span> SHOP
+                </a>
+</nav>
+</div>
+</div>
+<div class="fixed inset-0 bg-black/20 backdrop-blur-sm z-[55] hidden transition-opacity duration-300 opacity-0" id="drawer-overlay"></div>
+<main class="flex-grow pt-[80px]">
+<!-- Hero Section / Portrait -->
+<section class="px-margin-mobile md:px-margin-desktop py-margin-desktop md:py-section-gap max-w-container-max mx-auto reveal-on-scroll">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 md:col-start-2 order-2 md:order-1 z-10">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">
+                        Curating <br/>
+                        Elegance
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-md">
+                        A dedication to minimalist aesthetics and tactile editorial design, crafting experiences that resonate with understated luxury.
+                    </p>
+<a class="inline-block font-label-caps text-label-caps text-primary border-b border-primary hover:border-b-2 transition-all duration-300 pb-1" href="#story">
+                        DISCOVER THE STORY
+                    </a>
+</div>
+<div class="md:col-span-6 order-1 md:order-2 img-container relative border border-on-tertiary-container/30 aspect-[4/5] w-full max-w-[500px] mx-auto md:ml-auto">
+<img class="w-full h-full object-cover" data-alt="A sophisticated black and white portrait of a fashion designer in a well-lit, minimalist studio. The designer is dressed in understated, high-end clothing, looking thoughtfully off-camera. The lighting is soft and directional, highlighting the textures of the fabric and creating a serene, professional mood. The background is a crisp white wall with subtle shadows, reflecting a clean, high-fashion editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMvkkY52eDJTLAHfcURBnRjHQrEXdgWKYJqBbeeX0Rxq8O9cwsREVp3pDF3PqlMThg9DdwvenWt0qbtealaNrx176BB9vxCMhYSco9ZX57sUWDkFdiGM2fIj4ikjHy5yKtPz76heN3H77P6rczsG8aeiOBpCofq2_JBX5rIb6r4Vkc3vm5GBqhae3Iw3RJPEePRdBUavwuuxlGNHDscFVxzWmXTrRSF0n_svUIVmo52CeeMkMinK7xTA"/>
+</div>
+</div>
+</section>
+<!-- The Story Section -->
+<section class="bg-surface-container-low py-section-gap px-margin-mobile md:px-margin-desktop reveal-on-scroll" id="story">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4 md:col-start-2">
+<h2 class="font-label-caps text-label-caps text-secondary mb-4 tracking-widest">THE STORY BEHIND THE BRAND</h2>
+<div class="w-12 h-[1px] bg-outline-variant mb-8"></div>
+</div>
+<div class="md:col-span-6 font-headline-md text-headline-md text-primary space-y-8">
+<p>
+                            Founded on the belief that true luxury whispers rather than shouts, the brand emerged from a desire to strip away the superfluous. Every seam, every silhoutte, and every interaction is an exercise in intentionality.
+                        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            Drawing inspiration from physical print media, modern architecture, and the raw beauty of natural textiles, we approach design not just as garment creation, but as the curation of a lifestyle. It is about creating pieces that don't just occupy space, but define it with grace.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values Bento Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto reveal-on-scroll">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Core Values</h2>
+<div class="w-16 h-[1px] bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-gutter">
+<!-- Value 1 -->
+<div class="relative bg-surface-container p-8 md:p-12 border border-outline-variant/30 flex flex-col justify-end min-h-[300px] overflow-hidden group">
+<div class="absolute inset-0 z-0 opacity-20 group-hover:opacity-30 transition-opacity duration-500" data-alt="Close up shot of premium, textured woven fabric in warm cream and soft beige tones. The lighting highlights the intricate weave and organic threads, emphasizing a commitment to high-quality, sustainable materials. The aesthetic is tactile, luxurious, and highly detailed, fitting a high-end fashion brand's focus on quality." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7BDkK2afaOttnTyD0YqXVTBOsrC0t_POapIWj-ORpJAYaL56Y3Bx2o1yzxPr0eF5S6Nj3_62aOUhMK8qDgTLpKDK8Lag2_wQCKIH_gONDqc6Z9lVLibJ87-U2DZsWetUzXep33lANYT_rv4bspz3t7z8e5DHnM_z9svEUY6iGNetSGrRO711WOZOor3uii2oIR_Y5-FE2EIOkMwewMVf3qrS6igFE3MKaCFmJqmbA4iL0beFu4khizw')"></div>
+<div class="relative z-10">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Quality</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Uncompromising attention to detail and materials that endure.</p>
+</div>
+</div>
+<!-- Value 2 -->
+<div class="relative bg-surface-container p-8 md:p-12 border border-outline-variant/30 flex flex-col justify-end min-h-[300px] overflow-hidden group">
+<div class="absolute inset-0 z-0 opacity-20 group-hover:opacity-30 transition-opacity duration-500" data-alt="A tranquil scene of nature, featuring soft, dappled sunlight filtering through leaves onto a clean, white architectural surface. The mood is calm and environmentally conscious, utilizing a light color palette of soft greens and warm whites. This visual represents sustainability and harmony with the environment in a sophisticated, minimalist style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvRHQBWUlH2LH9A6zwP-UztRPqH2MauNRg3BVq7n5mp-HEEfaTun9eEa95nCK2S9s50jClKrxr0GKuNzSt-6Q9D63rT3DoVvhzoKnlRwKSz8sGWtAMsP-3hEj6kjmtC3K74VGKVB_BcTaqVF_qBYdC9_iyM2qJisBMGPPGAqRCfMCBik9nUNMLlXq8IU6UW2MrO8qPvoEo2aWZ5auyamA-fdbcLQhonkG4cZ_xc6HSdTqDyRAN0BkY8g')"></div>
+<div class="relative z-10">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Sustainability</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Mindful practices honoring both the craft and the environment.</p>
+</div>
+</div>
+<!-- Value 3 -->
+<div class="relative bg-surface-container p-8 md:p-12 border border-outline-variant/30 flex flex-col justify-end min-h-[300px] overflow-hidden group">
+<div class="absolute inset-0 z-0 opacity-20 group-hover:opacity-30 transition-opacity duration-500" data-alt="A diverse group of hands, elegantly posed, gently interacting with a piece of light, flowing silk fabric. The lighting is bright, soft, and even, creating a sense of unity and warmth. The composition is artistic and editorial, symbolizing inclusivity and universal elegance in a modern, light-mode setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-AA2NBWaWuGE7n3eC2xPOLd_q5q0J2f2XQf9bSkGyz5-ta1l2a5bACslJ0kmBF6lB7YEWg6oqOsJA-tTG4RqMuKWDce6k6OYTaGPC8kIFD0z8v8jzSberGdNGrr7ORbSUlAP1POcEe1ks6ObWDw4QufJ1KRHPMNJIHGBIYOedeTfUuRPDR9wHFmMlVX_sd-ogSLs3Ly029dEHpTFO2BKhvOWhFA7WQiQldmgg2KFkkpl03lcx4_t8pw')"></div>
+<div class="relative z-10">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Inclusivity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Designing for diverse bodies, celebrating individual beauty.</p>
+</div>
+</div>
+<!-- Value 4 -->
+<div class="relative bg-surface-container p-8 md:p-12 border border-outline-variant/30 flex flex-col justify-end min-h-[300px] overflow-hidden group">
+<div class="absolute inset-0 z-0 opacity-20 group-hover:opacity-30 transition-opacity duration-500" data-alt="A minimalist architectural detail showing sharp, clean lines and a subtle shadow play on a smooth, warm white surface. The image exudes timeless style, structure, and sophisticated restraint. The aesthetic is highly curated, reflecting a modern, luxury design philosophy with minimal ornamentation." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBW4DwhA4VP83yAgSe7YPrBnhucqoZXVBtSJ3dhPZBOMZMxSK5G8g21o_L5y3kwmPNh2rQqVWjsB__t3s5cVNjFKAG6i__BdeOcLfHrBbsuxhjIO-nXuxAqBEewpH0Swa1ub0ThuBvUcHz3lKltei6M9ZHkgDItJhs1q54Cy_ogG6W0JMSiOce_D7ZeHQMKXSxjDpeIYUI1LYJ6XzGvpGXFgktzvRpr6YEoRsHSnYPc0Xvlokk0bePZSA')"></div>
+<div class="relative z-10">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Style</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Timeless silhouettes that transcend fleeting trends.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonial Carousel -->
+<section class="bg-surface-bright py-section-gap overflow-hidden border-t border-outline-variant/20 reveal-on-scroll">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative">
+<div class="text-center mb-16">
+<h2 class="font-label-caps text-label-caps text-secondary tracking-widest mb-4">CLIENT VOICES</h2>
+</div>
+<div class="relative w-full overflow-hidden">
+<div class="carousel-track" id="testimonial-track">
+<!-- Testimonial 1 -->
+<div class="w-full flex-shrink-0 px-4 md:px-16 flex flex-col md:flex-row items-center gap-12">
+<div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border border-outline-variant/30 flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A stylish, candid portrait of a woman wearing a minimalist, high-end blouse, standing in a brightly lit art gallery. She has a natural, warm smile and relaxed posture. The background is slightly blurred but shows modern art pieces on clean white walls. The lighting is soft and natural, emphasizing a sophisticated, elegant lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASHHwIvwqcei9KZiQ2NC4GRUnzzvY72gdNh7S31TqDuY0d5RoZCdp8dEWc42qqX-EuG3rR_Wfw8TSsnZLEXlgNijl2HBHDCBzH4UIFNvjuAp4ljWdFE1ZXGzm0Ms2iHMS5lYyS8k7d704hjRQpFdJ7LJ3wv_gINeSx8suP5clUqL6cuZkgic7iTchIBLBTYtu0Ln7Ihf8_7BfYbtPkeWRV0Zr3Gs3z6_ntH3qAnc-bvH4Z-3YD_89krA"/>
+</div>
+<div class="text-center md:text-left">
+<p class="font-headline-md text-headline-md text-primary italic mb-6">
+                                    "The craftsmanship is unparalleled. Wearing these pieces feels less like putting on clothes and more like adopting a posture of confidence."
+                                </p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">— ELENA R., NEW YORK</p>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="w-full flex-shrink-0 px-4 md:px-16 flex flex-col md:flex-row items-center gap-12">
+<div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border border-outline-variant/30 flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A portrait of a sophisticated man in his 40s, wearing a sharply tailored, dark minimalist jacket against a warm cream background. He has a calm, confident expression. The lighting is editorial and precise, creating subtle contours on his face and highlighting the premium texture of his clothing. The overall mood is luxurious and serene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDREg5_t-56g3pzeyCJSOrTn2_ZCukZY6NG6VpJK9yQARTOmvfzBOMTT3sB8PX91LuQQaHtKedYH8tF2UkXnpkyQOD7F3nfQGSu_z3-OsGpBVgZgPT9tAxQlwZ-8tYwfMujStAvQNqmmwWgjpcv1evwq1bB2bLVPszO5ZiPJSO1yeBOfq_ZDO-57IVsncukMVIkYawcA9HhqhB3RaisyyA-VYmqrz5ZJNLgQuYS9I8E1zMNJTaY6TNJEw"/>
+</div>
+<div class="text-center md:text-left">
+<p class="font-headline-md text-headline-md text-primary italic mb-6">
+                                    "An aesthetic that speaks volumes through its silence. The attention to detail in every seam is simply breathtaking."
+                                </p>
+<p class="font-label-caps text-label-caps text-on-surface-variant">— MARCUS T., LONDON</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Carousel Controls -->
+<div class="flex justify-center gap-4 mt-12">
+<button aria-label="Previous" class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors" id="prev-btn">
+<span class="material-symbols-outlined">arrow_left</span>
+</button>
+<button aria-label="Next" class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors" id="next-btn">
+<span class="material-symbols-outlined">arrow_right</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest w-full relative border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto reveal-on-scroll">
+<div class="flex flex-col gap-8">
+<div class="font-headline-lg text-headline-lg text-primary">
+                    M. SOFAN SOFIANSYAH
+                </div>
+<div class="font-body-md text-body-md text-primary dark:text-on-primary-fixed">
+                    © 2024 M. SOFAN SOFIANSYAH. ALL RIGHTS RESERVED.
+                </div>
+</div>
+<nav class="flex flex-col md:flex-row gap-8 md:gap-12 font-label-caps text-label-caps">
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">COLLECTIONS</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">SERVICES</a>
+<a class="text-primary dark:text-on-primary-fixed underline decoration-1 hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">ABOUT</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">JOURNAL</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">CONTACT</a>
+</nav>
+</div>
+</footer>
+<script>
+        // Reveal on Scroll Logic
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Drawer Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('close-drawer');
+        const drawer = document.getElementById('nav-drawer');
+        const overlay = document.getElementById('drawer-overlay');
+
+        function toggleDrawer() {
+            const isOpen = !drawer.classList.contains('-translate-x-full');
+            if (isOpen) {
+                drawer.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+                setTimeout(() => overlay.classList.remove('opacity-100'), 10);
+            } else {
+                drawer.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+                setTimeout(() => overlay.classList.add('opacity-100'), 10);
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleDrawer);
+        closeBtn.addEventListener('click', toggleDrawer);
+        overlay.addEventListener('click', toggleDrawer);
+
+        // Simple Carousel Logic
+        const track = document.getElementById('testimonial-track');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        let currentIndex = 0;
+        const slides = track.children.length;
+
+        function updateCarousel() {
+            track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % slides;
+            updateCarousel();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + slides) % slides;
+            updateCarousel();
+        });
+    </script>
+</body></html>

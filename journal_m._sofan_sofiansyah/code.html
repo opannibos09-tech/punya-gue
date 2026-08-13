@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>M. Sofan Sofiansyah - Journal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@400&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f6efec",
+                    "surface-variant": "#e8e1de",
+                    "on-tertiary-fixed": "#261900",
+                    "on-tertiary-container": "#af9158",
+                    "inverse-surface": "#33302e",
+                    "primary-container": "#2d2d2d",
+                    "surface-dim": "#dfd9d6",
+                    "on-primary-fixed-variant": "#474747",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#5a4312",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#3d2a00",
+                    "primary-fixed": "#e4e2e1",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#d6c2be",
+                    "outline": "#747878",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#181919",
+                    "on-surface-variant": "#444748",
+                    "tertiary-fixed": "#ffdea4",
+                    "surface-tint": "#5f5e5e",
+                    "on-primary-fixed": "#1b1c1c",
+                    "tertiary": "#231700",
+                    "tertiary-fixed-dim": "#e4c285",
+                    "surface-container": "#f3ecea",
+                    "on-secondary-container": "#70615e",
+                    "on-background": "#1d1b1a",
+                    "surface-bright": "#fff8f5",
+                    "surface-container-low": "#f9f2ef",
+                    "surface": "#fff8f5",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#959494",
+                    "inverse-primary": "#c8c6c6",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#e8e1de",
+                    "secondary-fixed": "#f3deda",
+                    "secondary": "#6a5b58",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#ede7e4",
+                    "primary-fixed-dim": "#c8c6c6",
+                    "background": "#fff8f5",
+                    "secondary-container": "#f3deda",
+                    "on-secondary-fixed": "#241917",
+                    "outline-variant": "#c4c7c7",
+                    "on-surface": "#1d1b1a",
+                    "on-secondary-fixed-variant": "#514441"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "margin-tablet": "32px",
+                    "unit": "8px",
+                    "container-max": "1440px",
+                    "section-gap": "160px",
+                    "margin-mobile": "20px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "caption": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Playfair Display"
+                    ],
+                    "headline-md": [
+                            "Playfair Display"
+                    ],
+                    "label-caps": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "display-lg": [
+                            "Playfair Display"
+                    ],
+                    "display-lg-mobile": [
+                            "Playfair Display"
+                    ],
+                    "headline-xl": [
+                            "Playfair Display"
+                    ]
+            },
+            "fontSize": {
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "30px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "caption": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "40px",
+                            {
+                                    "lineHeight": "48px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "26px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg": [
+                            "84px",
+                            {
+                                    "lineHeight": "92px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg-mobile": [
+                            "48px",
+                            {
+                                    "lineHeight": "54px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-xl": [
+                            "60px",
+                            {
+                                    "lineHeight": "68px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .nav-scrolled {
+            background-color: #fff8f5;
+            border-bottom: 1px solid rgba(249, 228, 224, 0.3);
+        }
+        .img-hover-zoom {
+            overflow: hidden;
+        }
+        .img-hover-zoom img {
+            transition: transform 0.7s ease;
+        }
+        .img-hover-zoom:hover img {
+            transform: scale(1.05);
+        }
+        .text-link-hover {
+            position: relative;
+            display: inline-block;
+        }
+        .text-link-hover::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            transform: scaleX(0);
+            height: 1px;
+            bottom: 0;
+            left: 0;
+            background-color: currentColor;
+            transform-origin: bottom right;
+            transition: transform 0.25s ease-out;
+        }
+        .text-link-hover:hover::after {
+            transform: scaleX(1);
+            transform-origin: bottom left;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-tertiary-fixed selection:text-tertiary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 transition-colors duration-300" id="top-nav">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<button class="text-primary dark:text-primary-fixed hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 active:scale-[1.02] ease-out">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-headline-md text-headline-md tracking-tighter text-primary dark:text-primary-fixed">
+                M. SOFAN SOFIANSYAH
+            </div>
+<button class="font-label-caps text-label-caps text-primary dark:text-primary-fixed hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 active:scale-[1.02] ease-out">
+                CART
+            </button>
+</div>
+</header>
+<!-- Navigation Drawer (Hidden by default, structure provided based on JSON) -->
+<div class="fixed inset-0 z-[60] bg-black/50 hidden opacity-0 transition-opacity duration-300" id="nav-drawer">
+<nav class="h-full w-80 fixed left-0 top-0 bg-surface dark:bg-surface-dim shadow-xl dark:shadow-none transform -translate-x-full transition-transform duration-300 ease-in-out flex flex-col py-12 px-8">
+<div class="font-headline-md text-headline-md text-primary mb-12 flex justify-between items-center">
+                THE COLLECTIONS
+                <button class="text-on-surface-variant hover:text-primary transition-colors" id="close-drawer">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<ul class="flex flex-col gap-6 font-label-caps text-label-caps">
+<li>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+                        HOME
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="gallery_thumbnail">gallery_thumbnail</span>
+                        PORTFOLIO
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+                        ABOUT
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="content_cut">content_cut</span>
+                        SERVICES
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-4 text-primary font-bold tracking-widest border-l-2 border-primary pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+                        LOOKBOOK
+                    </a>
+</li>
+<li>
+<a class="flex items-center gap-4 text-on-surface-variant font-medium pl-4 hover:bg-surface-variant/20 transition-colors duration-200 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+                        SHOP
+                    </a>
+</li>
+</ul>
+</nav>
+</div>
+<main class="pt-24 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Header Section -->
+<section class="mb-24 md:mb-32 reveal-on-scroll">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-8 max-w-3xl">Journal &amp; Notes on Elegance.</h1>
+<!-- Filter Categories -->
+<div class="flex flex-wrap gap-8 font-label-caps text-label-caps text-on-surface-variant border-b border-outline-variant/30 pb-4">
+<a class="text-primary border-b border-primary pb-1" href="#">ALL</a>
+<a class="hover:text-primary transition-colors text-link-hover pb-1" href="#">STYLE TIPS</a>
+<a class="hover:text-primary transition-colors text-link-hover pb-1" href="#">TRENDS</a>
+<a class="hover:text-primary transition-colors text-link-hover pb-1" href="#">BEHIND THE SCENES</a>
+</div>
+</section>
+<!-- Featured Article (Hero Layout) -->
+<section class="mb-section-gap reveal-on-scroll">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-8 img-hover-zoom mb-8 md:mb-0 border border-outline-variant/30">
+<img class="w-full aspect-video object-cover" data-alt="A sophisticated editorial photograph in a high-end minimalist studio. A model wearing a tailored charcoal coat is positioned asymmetrically. Soft, diffused lighting creates a light-mode aesthetic, highlighting the texture of the fabric against a warm cream background. The mood is calm and luxurious." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcUKW6A949YlHSjvghQKub-8j-lPWya40fSnkCMw28N-4hr60iVfrfALJAqalFLipRCFbc-fKEM0XTPidGl4fOaft8CCMoIMQtf5CDa-sNbizScST9--rBZkRaC00uDv4Bug9xi0VMvcUyXIGjGzwOzav21GPJc5plteH7G8I2T9mcT-MhhlFjANIOB_cL0qcgGyKk-OvsxNgelYCvQhEiuhyPF5Ec8CfbMuBO2GGulmpOglgrohUSqQ"/>
+</div>
+<div class="md:col-span-4 flex flex-col items-start px-0 md:pl-8">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-4">STYLE TIPS</span>
+<h2 class="font-headline-lg text-headline-lg mb-6 text-primary">The Architecture of a Tailored Silhouette</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 line-clamp-3">
+                        Understanding the fundamental geometry that underpins modern suiting. We explore how sharp lines and deliberate proportions create an aura of effortless authority, stripping away the superfluous to reveal the essence of structure.
+                    </p>
+<a class="font-body-md text-body-md border-b border-primary pb-1 text-link-hover hover:text-on-tertiary-container transition-colors" href="#">Read More</a>
+</div>
+</div>
+</section>
+<!-- Bento Grid Feed -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter reveal-on-scroll">
+<!-- Card 1 (Portrait) -->
+<article class="flex flex-col group">
+<div class="img-hover-zoom mb-6 border border-outline-variant/30">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A close-up editorial shot of luxurious fabric textures. Intricate woven details in charcoal and gold tones, bathed in bright, natural window light. The setting implies a high-end atelier in a modern, light-filled space. The mood is tactile and refined." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8hzEx9lQnOT5i_OeJKXC9eTI_D72vqURYmVPSgJuUfwcn1N1W17_8q2ssx4hStjWw9FQLeAxpBH9eymFTvEsaokUgYFiL1mWFdAtOvzudAM8ttRYoOmPfcXLUgDm3USrQ448B2jsQprC2M63bI-kRsk7xwIsT3a5w-j1OcCjDyypx82Da7Gkeg1-etwePOuQMxLCHe2iGvJMkFGdJbsq2MO-izhf-j1xrgu8p_NehdXG8YUMZSZ7tcQ"/>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-3 opacity-60">TRENDS</span>
+<h3 class="font-headline-md text-headline-md mb-4 group-hover:text-on-tertiary-container transition-colors">Tactile Reality in the Digital Age</h3>
+<a class="font-body-md text-body-md mt-auto inline-block border-b border-transparent group-hover:border-primary transition-all self-start" href="#">Read More</a>
+</article>
+<!-- Card 2 (Portrait) -->
+<article class="flex flex-col group mt-0 md:mt-12">
+<div class="img-hover-zoom mb-6 border border-outline-variant/30">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A behind-the-scenes photograph of a fashion fitting in a stark, minimalist white room. A designer in a monochrome outfit adjusts a garment on a mannequin. High-key lighting emphasizes clean lines and the negative space around the subjects. The atmosphere is focused and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC8OWzQ7_EKubRjI-ZGFn34U_zlaXFhRvlzKgVIaGIBQ2xJAjr46aXEdLZT5EZPbcpc4hxPTjlpYmiPYe_19QjJurrZypDZfll00toz9ylwrx-pz_FtREYdKJuNW4p32-GtZd-foSsBxo9Y6c1GNxEWqE_P5i05xEX4q60IHmPgLA5X5b64VV6jPG5xQOC5GoOcypJrBwFa9pZAhw_mpJkEIE3ilP_R9ifX6gGo8l7j6Dz8QMKn_-jog"/>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-3 opacity-60">BEHIND THE SCENES</span>
+<h3 class="font-headline-md text-headline-md mb-4 group-hover:text-on-tertiary-container transition-colors">Drafting the Spring Collection</h3>
+<a class="font-body-md text-body-md mt-auto inline-block border-b border-transparent group-hover:border-primary transition-all self-start" href="#">Read More</a>
+</article>
+<!-- Card 3 (Portrait) -->
+<article class="flex flex-col group mt-0 lg:mt-24">
+<div class="img-hover-zoom mb-6 border border-outline-variant/30">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A serene still life composition featuring a minimalist leather accessory resting on a polished stone slab. The background is a soft, warm cream blur. Deliberate asymmetry and subtle soft shadows define the elegant light-mode visual style. The aesthetic is understated luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_GGmv4XS6XzZS6mZmOTgEU_t4acTiUdDPg-4Iubq-C7ar0EzG5mzflWUJFEGdUc6GnDyoPYKVCsp1uuDiIUM0I2zSauoI7CUtokUZqPYxb2barXavYYX_xNJhpKX7ZzdtG2QkL8O2XLqexlYc88P__3ZW2VDMJ1iyLb_x3hnx_R8Ml2sEaw7uX87sBC8tRMdYb8VsAh2OZx0zG9t-dGCxRkwT-hBufnQXPYhlEFMmRGIyfoWpXc8Esw"/>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-3 opacity-60">STYLE TIPS</span>
+<h3 class="font-headline-md text-headline-md mb-4 group-hover:text-on-tertiary-container transition-colors">The Weight of Accessories</h3>
+<a class="font-body-md text-body-md mt-auto inline-block border-b border-transparent group-hover:border-primary transition-all self-start" href="#">Read More</a>
+</article>
+</section>
+<!-- Newsletter Section (Asymmetric) -->
+<section class="mt-section-gap reveal-on-scroll py-24 bg-surface-container-low border-t border-outline-variant/20 -mx-margin-mobile md:-mx-margin-desktop px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 md:col-start-2">
+<h2 class="font-headline-lg text-headline-lg mb-6">Curated Notes.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Subscribe to receive occasional dispatches on style, design, and new collection previews.</p>
+</div>
+<div class="md:col-span-5 md:col-start-8">
+<form class="flex flex-col gap-6">
+<div class="relative">
+<label class="font-label-caps text-label-caps text-on-surface-variant mb-2 block" for="email">EMAIL ADDRESS</label>
+<input class="w-full bg-transparent border-0 border-b border-primary px-0 py-2 font-body-md text-body-md focus:ring-0 focus:border-on-tertiary-container transition-colors placeholder:text-surface-tint/50" id="email" placeholder="Enter your email" type="email"/>
+</div>
+<button class="bg-primary text-on-primary font-label-caps text-label-caps py-4 px-8 self-start hover:bg-on-tertiary-container transition-colors duration-300" type="button">
+                            SUBSCRIBE
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface-container-low dark:bg-surface-container-highest border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="font-headline-lg text-headline-lg text-primary">
+                M. SOFAN SOFIANSYAH
+            </div>
+<div class="flex flex-col md:flex-row gap-12 md:gap-24 w-full md:w-auto justify-end">
+<ul class="flex flex-col gap-4 font-label-caps text-label-caps">
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">COLLECTIONS</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">SERVICES</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">ABOUT</a></li>
+<li><a class="text-primary dark:text-on-primary-fixed underline decoration-1 hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">JOURNAL</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-on-primary-fixed transition-all duration-300" href="#">CONTACT</a></li>
+</ul>
+<div class="font-body-md text-body-md text-on-surface-variant max-w-xs mt-auto">
+<p class="font-label-caps text-label-caps mb-4">© 2024 M. SOFAN SOFIANSYAH. ALL RIGHTS RESERVED.</p>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Scroll reveal logic
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Top Nav Scroll Effect
+        const topNav = document.getElementById('top-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                topNav.classList.add('nav-scrolled');
+                topNav.classList.remove('bg-surface/80');
+            } else {
+                topNav.classList.remove('nav-scrolled');
+                topNav.classList.add('bg-surface/80');
+            }
+        });
+
+        // Simple Drawer Logic (assuming leading icon opens it)
+        const menuBtn = document.querySelector('header button span[data-icon="menu"]').parentElement;
+        const navDrawer = document.getElementById('nav-drawer');
+        const closeDrawer = document.getElementById('close-drawer');
+        const navInner = navDrawer.querySelector('nav');
+
+        menuBtn.addEventListener('click', () => {
+            navDrawer.classList.remove('hidden');
+            // Small delay to allow display:block to apply before animating opacity/transform
+            setTimeout(() => {
+                navDrawer.classList.remove('opacity-0');
+                navInner.classList.remove('-translate-x-full');
+            }, 10);
+        });
+
+        const closeMenu = () => {
+            navDrawer.classList.add('opacity-0');
+            navInner.classList.add('-translate-x-full');
+            setTimeout(() => {
+                navDrawer.classList.add('hidden');
+            }, 300);
+        }
+
+        closeDrawer.addEventListener('click', closeMenu);
+        navDrawer.addEventListener('click', (e) => {
+            if (e.target === navDrawer) closeMenu();
+        });
+
+    </script>
+</body></html>
